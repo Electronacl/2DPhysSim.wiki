@@ -10,6 +10,10 @@ Iron is a static material added in 1.0.0
 <th>[[Water|materials: Water]]</th>
 <th>Becomes Rust</th>
 </tr>
+<tr>
+<th>Acid</th>
+<th>Is absorbed and becomes water</th>
+</tr>
 </table>
 ## History
 <table>
