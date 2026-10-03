@@ -9,18 +9,18 @@ Water is a fluid material added in 0.0.0-0.
 </tr>
 <tr>
 <th>[[Sand|materials: Sand]]</th>
-<th>Absorbs and turns into mud</th>
+<th>Absorbs and turns into [[mud|materials: Mud]]</th>
 </tr>
 <tr>
-<th>Iron</th>
-<th>Turns iron into rust on contact</th>
+<th>[[Iron|materials: Iron]]</th>
+<th>Turns [[iron|materials: Iron]] into [[rust|materials: Rust]] on contact</th>
 </tr>
 <tr>
-<th>Sodium</th>
+<th>[[Sodium|materials: Sodium]]</th>
 <th>Explodes with radius 10</th>
 </tr>
 <tr>
-<th>Caesium</th>
+<th>[[Caesium|materials: Caesium]]</th>
 <th>Explodes with radius 50</th>
 </tr>
 </table>
