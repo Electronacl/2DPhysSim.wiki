@@ -8,7 +8,7 @@ Water is a fluid material added in 0.0.0-0.
 <th>Reaction</th>
 </tr>
 <tr>
-<th><a href="materials: sand">Sand</th>
+<th>[[Sand|materials: Sand]]</th>
 <th>Absorbs and turns into mud</th>
 </tr>
 <tr>
