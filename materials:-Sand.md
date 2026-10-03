@@ -7,7 +7,7 @@ Sand is a powder substance added to the game in release 0.0.0-0. It is relativel
 <th>Reaction</th>
 </tr>
 <tr>
-<th>Water</th>
+<th>[[Water|materials: Water]]</th>
 <th>Absorbed and turned into mud</th>
 </tr>
 </table>
