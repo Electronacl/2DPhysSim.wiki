@@ -33,7 +33,6 @@
 </tr>
 <tr>
 <th>0.1.0-1</th>
-<th>Interaction with thin slopes patched, also no longer teleports to the right. <br>
-Now reacts with lava to form stone</th>
+<th>Interaction with thin slopes patched, also no longer teleports to the right.</th>
 </tr>
 </table>
