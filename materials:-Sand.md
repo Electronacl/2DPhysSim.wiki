@@ -3,7 +3,7 @@ Sand is a powder material added to the game in release 0.0.0-0. It is relatively
 ## Reactions
 <table>
 <tr>
-<th>Substance</th>
+<th>Material</th>
 <th>Reaction</th>
 </tr>
 <tr>
