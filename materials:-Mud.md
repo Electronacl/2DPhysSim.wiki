@@ -23,6 +23,6 @@ Mud is a powder material added in release 0.0.0-0. It is heavier than all liquid
 </tr>
 <tr>
 <th>0.1.0-1</th>
-<th>Now becomes brick on contact with lave</th>
+<th>Now becomes brick on contact with lava</th>
 </tr>
 </table>
