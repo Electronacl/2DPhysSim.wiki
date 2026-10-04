@@ -15,6 +15,7 @@ Sand is a powder material added to the game in release 0.0.0-0. It is relatively
 <th>Transforms into [[glass|materials: Glass]]</th>
 </tr>
 </table>
+
 ## History
 <table>
 <tr>
@@ -27,6 +28,10 @@ Sand is a powder material added to the game in release 0.0.0-0. It is relatively
 </tr>
 <tr>
 <th>0.1.0-1</th>
-<th>Can now transform into glass</th>
+<th>Can now transform into glass on contact with lava</th>
+</tr>
+<tr>
+<th>0.4.0-6</th>
+<th>Patched interaction with thin slopes, again</th>
 </tr>
 </table>
