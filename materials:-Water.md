@@ -4,7 +4,7 @@ Water is a fluid material added in 0.0.0-0. It has an ID of 2.
 ## Reactions
 <table>
 <tr>
-<th>Substance</th>
+<th>Material</th>
 <th>Reaction</th>
 </tr>
 <tr>
