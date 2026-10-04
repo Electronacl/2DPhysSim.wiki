@@ -27,4 +27,8 @@ This was added into the game by a suggestion to Electronacl.
 <th>0.0.0-0</th>
 <th>First appearance</th>
 </tr>
+<tr>
+<th>0.4.0-6</th>
+<th>Patched interaction with thin slopes, again</th>
+</tr>
 </table>
