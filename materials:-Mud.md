@@ -11,6 +11,7 @@ Mud is a powder material added in release 0.0.0-0. It is heavier than all liquid
 <th>Transforms into [[brick|materials: Brick]] upon touch</th>
 </tr>
 </table>
+
 ## History
 <table>
 <tr>
