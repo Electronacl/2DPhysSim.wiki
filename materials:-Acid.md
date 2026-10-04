@@ -1,3 +1,5 @@
+Acid is a fluid material added in 0.0.0-0. It has ID 6.
+
 ## Reactions
 <table>
 <tr>
