@@ -37,4 +37,8 @@ Lava is a fluid material added in 0.1.0-1. It has an ID of 9.
 <th>0.2.0-2</th>
 <th>Now turns ice into hot water</th>
 </tr>
+<tr>
+<th>0.2.1-3</th>
+<th>Now biases more to the left to counteract the right-side bias</th>
+</tr>
 </table>
