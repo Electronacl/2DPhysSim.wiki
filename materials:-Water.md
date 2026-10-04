@@ -31,6 +31,14 @@ Water is a fluid material added in 0.0.0-0. It has an ID of 2.
 <th>[[Ice|materials: Ice]]</th>
 <th>Becomes [[ice|materials: Ice]] on contact with another piece of [[ice|materials: Ice]]</th>
 </tr>
+<tr>
+<th>[[Sponge(dry)|materials: Sponge(dry)]]</th>
+<th>Is absorbed and turns the sponge into a [[wet sponge|materials: Sponge(dry)]]</th>
+</tr>
+<tr>
+<th>[[Salt|materials: Salt]]</th>
+<th>Absorbs the salt and becomes [[saltwater|materials: Saltwater]]</th>
+</tr>
 </table>
 
 ## History
