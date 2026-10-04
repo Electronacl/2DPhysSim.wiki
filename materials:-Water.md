@@ -60,4 +60,9 @@ Now reacts with lava to form stone</th>
 <th>0.4.0-6</th>
 <th>Patched interaction with thin slopes, again</th>
 </tr>
+<tr>
+<th>0.5.0-7</th>
+<th>Can now be absorbed using a dry sponge<br>
+Can be combined with salt to make saltwater</th>
+</tr>
 </table>
