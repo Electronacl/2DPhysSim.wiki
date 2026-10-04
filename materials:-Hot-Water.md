@@ -15,6 +15,7 @@ It is planned to be removed from the material list in a future update.
 <th>Transforms it into hot water upon touch</th>
 </tr>
 </table>
+
 ## History
 <table>
 <tr>
