@@ -37,4 +37,8 @@ Acid is a fluid material added in 0.0.0-0. It has ID 6.
 <th>0.1.0-1</th>
 <th>Interaction with thin slopes patched, also no longer teleports to the right.</th>
 </tr>
+<tr>
+<th>0.2.1-3</th>
+<th>Now biases more to the left to counteract the right-side bias</th>
+</tr>
 </table>
