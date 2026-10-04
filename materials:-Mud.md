@@ -1,4 +1,4 @@
-Mud is a powder material added in release 0.0.0-0. It is heavier than all liquids, and therefore sinks.
+Mud is a powder material added in release 0.0.0-0. It is heavier than all liquids, and therefore sinks. Its ID is 4.
 
 ## Reactions
 This material is unreactive
