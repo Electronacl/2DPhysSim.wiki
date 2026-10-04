@@ -51,4 +51,8 @@ Now reacts with lava to form stone</th>
 <th>0.2.0-2</th>
 <th>Now forms ice on contact with ice</th>
 </tr>
+<tr>
+<th>0.2.1-3</th>
+<th>Now biases more to the left to counteract the right-side bias</th>
+</tr>
 </table>
