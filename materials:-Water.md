@@ -29,7 +29,7 @@ Water is a fluid material added in 0.0.0-0. It has an ID of 2.
 </tr>
 <tr>
 <th>[[Ice|materials: Ice]]</th>
-<th>Becomes ice on contact with another piece of [[ice|materials: Ice]]</th>
+<th>Becomes [[ice|materials: Ice]] on contact with another piece of [[ice|materials: Ice]]</th>
 </tr>
 </table>
 ## History
