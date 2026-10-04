@@ -1,4 +1,4 @@
-Water is a fluid material added in 0.0.0-0.
+Water is a fluid material added in 0.0.0-0. It has an ID of 2.
 
 
 ## Reactions
@@ -23,6 +23,14 @@ Water is a fluid material added in 0.0.0-0.
 <th>[[Caesium|materials: Caesium]]</th>
 <th>Explodes with radius 50</th>
 </tr>
+<tr>
+<th>[[Lava|materials: Lava]]</th>
+<th>Is absorbed and becomes [[stone|materials: Stone]]</th>
+</tr>
+<tr>
+<th>[[Ice|materials: Ice]]</th>
+<th>Becomes ice on contact with another piece of ice [[ice|materials: Ice]]</th>
+</tr>
 </table>
 ## History
 <table>
@@ -40,7 +48,7 @@ Water is a fluid material added in 0.0.0-0.
 Now reacts with lava to form stone</th>
 </tr>
 <tr>
-<th>0.0.0-0</th>
-<th>First appearance</th>
+<th>0.2.0-2</th>
+<th>Now forms ice on contact with ice</th>
 </tr>
 </table>
