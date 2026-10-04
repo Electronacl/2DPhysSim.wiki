@@ -11,6 +11,7 @@ Rust is a static material that can be obtained through reacting water with iron.
 <th>Becomes [[water|materials: Water]]</th>
 </tr>
 </table>
+
 ## History
 <table>
 <tr>
