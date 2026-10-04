@@ -1,5 +1,7 @@
 Sodium is a powder material added in release 0.0.0-0. It has explosive properties. It has an ID of 7.
 
+This was added into the game as a test before caesium was added, to see whether small explosions could work.
+
 ## Reactions
 <table>
 <tr>
