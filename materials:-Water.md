@@ -34,4 +34,13 @@ Water is a fluid material added in 0.0.0-0.
 <th>0.0.0-0</th>
 <th>First appearance</th>
 </tr>
+<tr>
+<th>0.1.0-1</th>
+<th>Interaction with thin slopes patched, also no longer teleports to the right. <br>
+Now reacts with lava to form stone</th>
+</tr>
+<tr>
+<th>0.0.0-0</th>
+<th>First appearance</th>
+</tr>
 </table>
