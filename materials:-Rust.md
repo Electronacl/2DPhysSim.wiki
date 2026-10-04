@@ -1,4 +1,4 @@
-Rust is a static material that can be obtained through reacting water with iron.
+Rust is a static material that can be obtained through reacting water with iron. Its ID is 5.
 
 ## Reactions
 <table>
