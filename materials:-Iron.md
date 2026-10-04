@@ -15,6 +15,7 @@ Iron is a static material added in 0.0.0-0. Its ID is 3.
 <th>Is absorbed and becomes [[water|materials: Water]]</th>
 </tr>
 </table>
+
 ## History
 <table>
 <tr>
