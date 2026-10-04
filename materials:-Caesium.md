@@ -13,6 +13,10 @@ This was added into the game by a suggestion to Electronacl.
 <th>Explodes with radius 50</th>
 </tr>
 <tr>
+<th>[[Saltwater|materials: Saltwater]]</th>
+<th>Explodes with radius 50</th>
+</tr>
+<tr>
 <th>[[Acid|materials: Acid]]</th>
 <th>Absorbed and becomes air</th>
 </tr>
@@ -31,5 +35,9 @@ This was added into the game by a suggestion to Electronacl.
 <tr>
 <th>0.4.0-6</th>
 <th>Patched interaction with thin slopes, again</th>
+</tr>
+<tr>
+<th>0.5.0-7</th>
+<th>Now also explodes on contact with saltwater, similar to water</th>
 </tr>
 </table>
