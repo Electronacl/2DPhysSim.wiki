@@ -19,6 +19,7 @@ Ice is a static spreading material added in update 0.2.0-2. It has an ID of 13.
 <th>Becomes [[hot water|materials: Hot Water]] on touch</th>
 </tr>
 </table>
+
 ## History
 <table>
 <tr>
