@@ -1,4 +1,4 @@
-Sand is a powder material added to the game in release 0.0.0-0. It is relatively unreactive and is less dense than all liquids.
+Sand is a powder material added to the game in release 0.0.0-0. It is relatively unreactive and is less dense than all liquids. It has an ID of 1
 
 ## Reactions
 <table>
