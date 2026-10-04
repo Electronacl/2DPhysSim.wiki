@@ -30,4 +30,8 @@ Iron is a static material added in 0.0.0-0. Its ID is 3.
 <th>0.0.0-0</th>
 <th>First appearance</th>
 </tr>
+<tr>
+<th>0.5.0-7</th>
+<th>Can now be turned into rust through saltwater</th>
+</tr>
 </table>
