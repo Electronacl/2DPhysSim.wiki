@@ -41,4 +41,9 @@ Acid is a fluid material added in 0.0.0-0. It has ID 6.
 <th>0.2.1-3</th>
 <th>Now biases more to the left to counteract the right-side bias</th>
 </tr>
+</tr>
+<tr>
+<th>0.4.0-6</th>
+<th>Patched interaction with thin slopes, again</th>
+</tr>
 </table>
