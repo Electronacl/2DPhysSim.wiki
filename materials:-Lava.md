@@ -30,6 +30,14 @@ Lava is a fluid material added in 0.1.0-1. It has an ID of 9.
 <th>[[Sponge(wet)|materials: Sponge(wet)]]</th>
 <th>Turns it into [[sponge(dry)|materials: Sponge(dry)]] on contact</th>
 </tr>
+<tr>
+<th>[[Saltwater|materials: Saltwater]]</th>
+<th>Turns it into [[salt|materials: Salt]] on contact</th>
+</tr>
+<tr>
+<th>[[Salt|materials: Salt]]</th>
+<th>Explodes with radius 2</th>
+</tr>
 </table>
 
 ## History
@@ -60,6 +68,8 @@ Lava is a fluid material added in 0.1.0-1. It has an ID of 9.
 </tr>
 <tr>
 <th>0.5.0-7</th>
-<th>Now turns wet sponge into dry sponge</th>
+<th>Now turns wet sponge into dry sponge<br>
+Turns saltwater into salt<br>
+Explodes on contact with salt</th>
 </tr>
 </table>
