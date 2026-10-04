@@ -49,4 +49,8 @@ Lava is a fluid material added in 0.1.0-1. It has an ID of 9.
 <th>0.2.2-4</th>
 <th>Lava now transforms rust back into iron</th>
 </tr>
+<tr>
+<th>0.4.0-6</th>
+<th>Patched interaction with thin slopes, again</th>
+</tr>
 </table>
