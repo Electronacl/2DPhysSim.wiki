@@ -15,6 +15,6 @@ This material is unreactive.
 <tr>
 <th>0.2.0-2</th>
 <th>Fixed a bug where glass would cause any materials placed later to be darker than normal<br>
-adjusted the red and green channels for all colour variants</th>
+Adjusted the red and green channels for all colour variants</th>
 </tr>
 </table>
