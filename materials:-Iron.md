@@ -3,7 +3,7 @@ Iron is a static material added in 1.0.0. Its ID is 3.
 ## Reactions
 <table>
 <tr>
-<th>Substance</th>
+<th>Material</th>
 <th>Reaction</th>
 </tr>
 <tr>
