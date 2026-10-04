@@ -22,6 +22,10 @@ Lava is a fluid material added in 0.1.0-1. It has an ID of 9.
 <th>[[Ice|materials: Ice]]</th>
 <th>Turns it into [[hot water|materials: Hot Water]] on contact</th>
 </tr>
+<tr>
+<th>[[Rust|materials: Rust]]</th>
+<th>Turns it into [[iron|materials: Iron]] on contact</th>
+</tr>
 </table>
 ## History
 <table>
@@ -40,5 +44,9 @@ Lava is a fluid material added in 0.1.0-1. It has an ID of 9.
 <tr>
 <th>0.2.1-3</th>
 <th>Now biases more to the left to counteract the right-side bias</th>
+</tr>
+<tr>
+<th>0.2.2-4</th>
+<th>Lava now transforms rust back into iron</th>
 </tr>
 </table>
