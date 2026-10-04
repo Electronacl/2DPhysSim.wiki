@@ -26,6 +26,10 @@ Lava is a fluid material added in 0.1.0-1. It has an ID of 9.
 <th>[[Rust|materials: Rust]]</th>
 <th>Turns it into [[iron|materials: Iron]] on contact</th>
 </tr>
+<tr>
+<th>[[Sponge(wet)|materials: Sponge(wet)]]</th>
+<th>Turns it into [[sponge(dry)|materials: Sponge(dry)]] on contact</th>
+</tr>
 </table>
 
 ## History
@@ -53,5 +57,9 @@ Lava is a fluid material added in 0.1.0-1. It has an ID of 9.
 <tr>
 <th>0.4.0-6</th>
 <th>Patched interaction with thin slopes, again</th>
+</tr>
+<tr>
+<th>0.5.0-7</th>
+<th>Now turns wet sponge into dry sponge</th>
 </tr>
 </table>
