@@ -1,4 +1,4 @@
-Sodium is a powder material added in release 0.0.0-0. It has explosive properties. It has an ID of 7.
+Lava is a fluid material added in 0.1.0-1. It has an ID of 9.
 
 ## Reactions
 <table>
