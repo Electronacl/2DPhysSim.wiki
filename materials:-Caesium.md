@@ -17,6 +17,7 @@ This was added into the game by a suggestion to Electronacl.
 <th>Absorbed and becomes air</th>
 </tr>
 </table>
+
 ## History
 <table>
 <tr>
