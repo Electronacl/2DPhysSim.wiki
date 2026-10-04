@@ -23,6 +23,7 @@ Acid is a fluid material added in 0.0.0-0. It has ID 6.
 <th>Absorbs and turns into air</th>
 </tr>
 </table>
+
 ## History
 <table>
 <tr>
