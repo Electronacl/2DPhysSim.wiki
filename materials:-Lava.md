@@ -27,6 +27,7 @@ Lava is a fluid material added in 0.1.0-1. It has an ID of 9.
 <th>Turns it into [[iron|materials: Iron]] on contact</th>
 </tr>
 </table>
+
 ## History
 <table>
 <tr>
